@@ -17,8 +17,8 @@ Minha atuação envolve desde o desenvolvimento de aplicações até a criação
 - 🤖 **Inteligência Artificial:** Agentes inteligentes, assistentes virtuais e automações com IA.
 - 📱 **Desenvolvimento Mobile:** Aplicações utilizando Flutter e Dart.
 - 🐍 **Backend e Automação:** Python, APIs REST e integração entre sistemas.
-- 🗄️ **Banco de Dados:** PostgreSQL, Supabase e SQLite.
-- 🔗 **Integrações:** APIs, WhatsApp, n8n e automação de processos empresariais.
+- 🗄️ **Banco de Dados:** PostgreSQL, MySQL, Supabase e Firebase.
+- 🔗 **Integrações:** APIs, WhatsApp, ia bots e automação de processos empresariais.
 - ☁️ **Infraestrutura:** Docker, Linux, VPS, Coolify e ambientes self-hosted.
 
 ### 🛠️ Tecnologias e ferramentas
@@ -29,11 +29,11 @@ Minha atuação envolve desde o desenvolvimento de aplicações até a criação
 
 **Backend e banco de dados**
 
-`FastAPI` `Supabase` `PostgreSQL` `SQLite`
+`FastAPI` `Supabase` `PostgreSQL` `Firebase`
 
 **Automação e inteligência artificial**
 
-`n8n` `OpenAI` `WhatsApp API` `REST APIs`
+`OoenRouter` `IA Bots` `WhatsApp API` `REST APIs`
 
 **Infraestrutura e DevOps**
 
